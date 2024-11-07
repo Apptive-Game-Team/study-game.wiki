@@ -1,6 +1,12 @@
-### 깃허브
-* [깃 허브에 대해](https://github.com/Apptive-Game-Team/study-game/wiki/깃-허브에-대해)
-### Hw Sol
+### Git
+ * [Git]
+### Git Hub
+* [GitHub](https://github.com/Apptive-Game-Team/study-game/wiki/깃-허브에-대해)
+  * [GitHub Desktop]
+* [Convention]
+### Work Flow
+### Unity
+### Homework Solution
 * [Week 1]
 * [Week 2]
 * [Week 3]
